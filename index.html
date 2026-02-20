@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CS2 Fan Site</title>
+
+    <!-- CSS EXTERNO -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- CSS INTERNO (apenas nesta página) -->
+<style>
+    .banner-text {
+        background: rgba(10,10,15,0.85);
+        padding: 30px;
+        border-radius: 12px;
+        border: 2px solid #22C55E;
+        animation: aparecer 1.5s ease;
+    }
+
+    @keyframes aparecer {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+
+
+<header>
+
+    <div class="logo">
+        <!-- CSS EM LINHA -->
+        <img src="logo1.png" style="width:50px;">
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="maps.html">Mapas</a></li>
+            <li><a href="weapons.html">Armas</a></li>
+            <li><a href="news.html">Notícias</a></li>
+		    <li><a href="credits.html">Créditos</a></li>
+
+            <li>
+                <a href="https://www.counter-strike.net/cs2"
+                   target="_blank">
+                   Site Oficial
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+</header>
+
+
+<!-- BANNER -->
+<section class="banner">
+
+    <img src="banner.png" class="banner-img">
+
+    <div class="banner-content">
+
+        <div class="banner-text">
+
+            <h1>Counter-Strike 2</h1>
+
+            <p>
+                O FPS competitivo mais popular do mundo.
+                Aqui encontras mapas, armas, torneios
+                e todas as novidades.
+            </p>
+
+            <a href="news.html" class="btn">
+                Ver Notícias
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTEÚDO -->
+<main>
+
+    <h2 class="section-title">Destaques</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="dust2.png">
+            <h3>Dust II</h3>
+            <p>O mapa mais icónico do CS.</p>
+        </div>
+
+        <div class="card">
+            <img src="ak47.png">
+            <h3>AK-47</h3>
+            <p>A arma mais poderosa.</p>
+        </div>
+
+        <div class="card">
+            <img src="esports.jpg">
+            <h3>eSports</h3>
+            <p>Competições mundiais.</p>
+        </div>
+
+    </div>
+
+</main>
+
+
+<footer>
+
+    <p>
+        © 2026 - CS2 Fan Site<br>
+        Criado por: Raul Pereira
+    </p>
+
+</footer>
+
+</body>
+</html>
